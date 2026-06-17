@@ -1,0 +1,18 @@
+<svg viewBox="0 0 1024 1024" xmlns="http://www.w3.org/2000/svg">
+<rect width="1024" height="1024" rx="225.28" fill="#4F6BFF"/>
+<g transform="translate(130,130) scale(3.82)"><path d="M 179.674,54.000 L 179.674,146.000 L 100.000,192.000 L 20.326,146.000 L 20.326,54.000 L 100.000,8.000 Z M 167.550,61.000 L 167.550,139.000 L 100.000,178.000 L 32.450,139.000 L 32.450,61.000 L 100.000,22.000 Z" fill="#FFFFFF" fill-rule="evenodd"/>
+<path d="M 36.000,136.000 L 50.000,76.000 L 100.000,30.000 L 150.000,76.000 L 164.000,136.000 Z" fill="#B87333"/>
+<path d="M 50.000,130.000 L 62.000,80.000 L 100.000,42.000 L 138.000,80.000 L 150.000,130.000 Z" fill="#0B1130"/>
+<path d="M 56.000,126.000 L 67.000,82.000 L 100.000,47.000 L 133.000,82.000 L 144.000,126.000 Z" fill="#8A5424"/>
+<path d="M 87.000,90.000 L 113.000,90.000 L 141.000,126.000 L 100.000,158.000 L 59.000,126.000 Z" fill="#0A0E24"/>
+<rect x="91.19" y="149.08" width="17.63" height="1.84" rx="0.55" fill="#5B72E0"/>
+<rect x="77.96" y="136.91" width="44.08" height="2.19" rx="0.66" fill="#5B72E0"/>
+<rect x="66.08" y="122.70" width="67.84" height="2.60" rx="0.78" fill="#5B72E0"/>
+<rect x="76.11" y="107.48" width="47.78" height="3.04" rx="0.91" fill="#5B72E0"/>
+<rect x="84.81" y="94.29" width="30.39" height="3.42" rx="1.03" fill="#5B72E0"/>
+<path d="M 100.00,158.00 L 64.74,126.00" stroke="#E8ECFF" stroke-width="2" fill="none" stroke-linecap="round"/>
+<path d="M 100.00,158.00 L 135.26,126.00" stroke="#E8ECFF" stroke-width="2" fill="none" stroke-linecap="round"/>
+<path d="M 64.74,126.00 L 88.82,90.00" stroke="#E8ECFF" stroke-width="2" fill="none" stroke-linecap="round"/>
+<path d="M 135.26,126.00 L 111.18,90.00" stroke="#E8ECFF" stroke-width="2" fill="none" stroke-linecap="round"/>
+<path d="M 91,88 L 91,77 Q 91,65.5 100,65.5 Q 109,65.5 109,77 L 109,88 Z" fill="#FFFFFF"/></g>
+</svg>
